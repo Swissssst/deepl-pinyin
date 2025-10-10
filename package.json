@@ -1,0 +1,15 @@
+{
+  "name": "deepl-pinyin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/content.js --bundle --minify --format=iife --target=chrome120,firefox120 --outdir=/mnt/c/Users/Tyler/deepl-pinyin/dist && cp manifest.json /mnt/c/Users/Tyler/deepl-pinyin/dist/",
+    "dev": "npm run build -- --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.10"
+  },
+  "dependencies": {
+    "pinyin-pro": "^3.27.0"
+  }
+}
